@@ -1,0 +1,10 @@
+clean-copy test 2026-12-29
+sha256sum -c SHA256SUMS: all OK
+compile g++ -O3 -march=native -fopenmp: OK
+slot-one 55752817: length 35
+small scan 11..10000000: valid=4285710 best=31@9071369 unresolved=0
+negative control broken-tracker disagrees on 853 cases PASS
+negative control tampered histogram rejected PASS
+negative control tampered record rejected PASS
+ALL VERIFY PASS
+CLEAN_COPY_PASS
